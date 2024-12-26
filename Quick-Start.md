@@ -105,6 +105,10 @@ int main(void) {
 	return 0;
 }
 ```
+Compile code(You must install raylib library)
+```bash
+cc -lraylib -lm -o main main.c
+```
 ## Result of the [code](example/hello-world-raylib-renderer)
 ![image](https://github.com/user-attachments/assets/604ce3e7-9844-4869-bc65-9f9b083d3786)
 
